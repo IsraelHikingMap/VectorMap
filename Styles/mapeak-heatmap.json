@@ -8,7 +8,7 @@
   "sources": {
     "OSM_heatmap": {
       "type": "vector",
-      "tiles": ["https://mapeak.com/vector/data/OSM_heatmap/{z}/{x}/{y}.mvt"],
+      "tiles": ["https://mapeak.com/vector/data/mapeak_heatmap/{z}/{x}/{y}.mvt"],
       "minzoom": 7
     }
   },
