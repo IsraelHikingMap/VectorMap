@@ -9,6 +9,7 @@
     "OSM_heatmap": {
       "type": "vector",
       "tiles": ["https://mapeak.com/vector/data/mapeak_heatmap/{z}/{x}/{y}.mvt"],
+      "sparse": true,
       "minzoom": 7
     }
   },
